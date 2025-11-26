@@ -1,1 +1,1 @@
-🧩 Reemplazo del componente privado product-item-image
+<div style="background:#fff3cd; border-left:4px solid #ffca2c; padding:15px; margin:20px 0; border-radius:4px;"> <b>⚠️ AVISO IMPORTANTE</b><br><br> Este desarrollo <b>reemplaza completamente</b> el componente privado <code>product-item-image</code>. Los componentes privados de Tienda Nube <b>no pueden modificarse</b> ni sobrescribirse parcialmente, por lo que fue necesario eliminarlo y reconstruir su funcionalidad desde cero. </div>
